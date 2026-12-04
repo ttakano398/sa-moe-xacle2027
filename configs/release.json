@@ -1,0 +1,51 @@
+{
+ "_note": "Released checkpoints: one Hugging Face model repository with the folders SA-MoE/, DistSA-MoE/ and SA-MoE-DQ/, downloaded into checkpoints/. Each expert file is stored once, in the folder of the model that trained it: DistSA-MoE uses SA-MoE's finelap and krr files, SA-MoE-DQ (gate only) uses SA-MoE's files and DistSA-MoE's qwen3 file, and DistQwen3 is DistSA-MoE's qwen3 file. M2D-CLAP is not released (its licence forbids it); `prepare` trains it. Fold models are not released: no released model needs them at inference. revision null = not yet uploaded.",
+ "hub": {
+  "repo": "ttakano398/sa-moe-xacle2027",
+  "revision": null
+ },
+ "models": {
+  "sa-moe": {
+   "folder": "SA-MoE",
+   "gate": "gate.json",
+   "experts": {
+    "aurola": "aurola.safetensors",
+    "af3": "af3.safetensors",
+    "qwen3": "qwen3.safetensors",
+    "finelap": "finelap.safetensors",
+    "krr": "krr.safetensors"
+   },
+   "sha256": {
+    "gate.json": "4a4b9aa35c7590c9b78607293880cd679a79fe3d7441e63a6e355b351abb6692",
+    "aurola.safetensors": "6fc15e2f190791e9250b4e7b606987a6589b7a59438f44a01ed23bd82b0eff90",
+    "af3.safetensors": "884be0048be0ce848c1fb88c52c72e851759f4192f797037d3f77e7fad7b5488",
+    "qwen3.safetensors": "cea65edca9f84ccea6ae86cabf1ac37fcaf605a24b0493235634f9603a54d39e",
+    "finelap.safetensors": "3c3b22e19f49a054c369b436eedc0f014ab656c954c12fb716bc47a1d81b09fe",
+    "krr.safetensors": "92b5c912c8c84c3ffdaad5354bfcb86536ebcb7459042807bf1a1b9965a9ba05"
+   }
+  },
+  "distsa-moe": {
+   "folder": "DistSA-MoE",
+   "gate": "gate.json",
+   "experts": {
+    "aurola": "aurola.safetensors",
+    "af3": "af3.safetensors",
+    "qwen3": "qwen3.safetensors"
+   },
+   "sha256": {
+    "gate.json": "9b9dd29d8d6eb34da773067b5da88c8bdc44a9232745852168c1c0611d0f013b",
+    "aurola.safetensors": "255e055441f536b97d7a3eb6bce48d32cae9b42aff60978d49b83adc38412159",
+    "af3.safetensors": "7573387fb025f5243cd85b0e5e61a1db67dc7cf096d51ce602ed571dbdeb2bd2",
+    "qwen3.safetensors": "7e8db4f0c389b989b706e20f9a3ce9f40d4d8fb34978698a40984db354205a99"
+   }
+  },
+  "sa-moe-dq": {
+   "folder": "SA-MoE-DQ",
+   "gate": "gate.json",
+   "experts": {},
+   "sha256": {
+    "gate.json": "70ae2737b8f444abd3056a4e854e4e87e9dfc2cd179a6ea45a955bbf34edf6b6"
+   }
+  }
+ }
+}

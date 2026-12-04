@@ -1,0 +1,17 @@
+{
+ "_note": "SA-MoE: the six initial experts and the score-adaptive gating module. gate q and T: the values selected for the released model by `sa_moe.gate.search` (Optuna TPE seed 0, 100 trials, mean SRCC over the four Train OOF folds; job31 trial 61). `train --gate published` refits with them; the default `train` searches again on its own OOF bank.",
+ "name": "SA-MoE",
+ "stage": "initial",
+ "experts": [
+  "aurola",
+  "af3",
+  "m2d",
+  "finelap",
+  "qwen3",
+  "krr"
+ ],
+ "gate": {
+  "q": 0.8198929529014319,
+  "T": 0.36472840137979146
+ }
+}

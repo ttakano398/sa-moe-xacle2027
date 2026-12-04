@@ -1,0 +1,71 @@
+{
+ "description": "Audio Flamingo 3: LoRA (rank 16, alpha 32, dropout 0.05) on the query/key/value/output projections of the self-attention in all language-model layers, on the audio-language projector (linear_1, linear_2) and on the self-attention (q/k/v/out) of the last 8 of the 32 audio-encoder layers (24-31, layer_fraction 0.25), plus a two-layer MLP regression head; all pretrained weights frozen.",
+ "architecture": "alm",
+ "env": "alm",
+ "seed": 3,
+ "lr_peak_epoch": 0,
+ "max_len": 10,
+ "screening_threshold": 5,
+ "loss": {
+  "weights": [
+   1.0,
+   0.5
+  ],
+  "margin": 0.1
+ },
+ "optimizer": {
+  "weight_decay": 0.0,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08
+ },
+ "batch_size": 4,
+ "lr": 0.0001,
+ "epochs": 10,
+ "early_stop_patience": 10,
+ "alm": {
+  "hidden": 1024,
+  "dropout": 0.1,
+  "gradient_checkpointing": true,
+  "frozen_modules": [
+   "audio_tower"
+  ],
+  "prompt": {
+   "instruction": "Caption: {caption}\nHow well does the audio match the caption? Rate from 0 to 10."
+  },
+  "lora": {
+   "rank": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "target_modules": ".*(language_model.*\\.(q_proj|k_proj|v_proj|o_proj)|multi_modal_projector\\.linear_[12])$",
+   "frozen_module_targets": {
+    "module": "audio_tower",
+    "layer_fraction": 0.25,
+    "projections": [
+     "q_proj",
+     "k_proj",
+     "v_proj",
+     "out_proj"
+    ]
+   }
+  }
+ },
+ "backbone": {
+  "pin": "af3",
+  "model_id": "nvidia/audio-flamingo-3-hf",
+  "revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+  "model_class": "AudioFlamingo3ForConditionalGeneration",
+  "torch_dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "sampling_rate": 16000,
+  "processor_kwargs": {
+   "text_kwargs": {
+    "padding": true
+   }
+  },
+  "submodule": null,
+  "local_dir": "alm/audio-flamingo-3-hf"
+ }
+}

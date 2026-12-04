@@ -1,0 +1,52 @@
+{
+ "_note": "Leave-one-pair-out folds; the generator pair of each fold plays the unseen generators. Hashes of the files folds.build writes.",
+ "pairs": {
+  "A": [
+   "audiogen",
+   "tangoflux"
+  ],
+  "B": [
+   "make-an-audio2",
+   "stable_audio"
+  ],
+  "C": [
+   "audioldm",
+   "tango2"
+  ],
+  "D": [
+   "audioldm2",
+   "tango"
+  ]
+ },
+ "components_sha256": "c6242e439368c44c181353cf638a7c3ae0e4cff9784d67f08795332b757c71bc",
+ "expected_sha256": {
+  "A": {
+   "heldout_average.csv": "f6631e5bc0175b4d3960b9b7ac4c026c44768f43f564b7912777db94a078cc59",
+   "train.csv": "0e0d3b0c8c6040a8d5ab1af681c70f7f4bda63384df0b464199db76bdc50c49c",
+   "train_average.csv": "afb4e3ee1e99170aa440a387128fa0ec774542485a6b75dbf557bcfa0709dd09",
+   "validation.csv": "2b71e1d1e33014daafd2a396d35ea459a64025b8a3c8e688e3758f0af5845c84",
+   "validation_average.csv": "ce86ba8916d491efe00cd15ff6dce95f83dcf292e871060225cb03bcc001fbc4"
+  },
+  "B": {
+   "heldout_average.csv": "7dcda0367592aecd3a1bcbf746fb60784f81cefeb34a95ab6e8c98fe0eefba81",
+   "train.csv": "e58ba4f33ef4809594508c6af7f9daded9b476a74301ff0d743257c0e81e6b09",
+   "train_average.csv": "cd1fbff10684d0988cdbf5d4bf6a5cca899002c074f34bbfc50709998ec2df8f",
+   "validation.csv": "a1d057ed66ebc7a8e92a1a8714d8bbf0a2b58a34cf12ffba0676dd8aadf447d2",
+   "validation_average.csv": "4c214cf408fe2c2c51c701bfe8c77d9feb2bc317f59eb1a9507c8cc60c69884a"
+  },
+  "C": {
+   "heldout_average.csv": "a7bd0ef939d7f58873bc1d936c384ef37ec1ec9a1e0ce92ee0850c43dc14ed7a",
+   "train.csv": "91919a2221811d5a2db3e630da8bba08c7574d42670841534d2b71d5e6f1d63c",
+   "train_average.csv": "22d26693e6f1ee73926db2f954fb69d2fef0e02373de4e5e5313dbbeb52c9895",
+   "validation.csv": "91b6032c01c5011a62a55158c211a7148e804a7d243cf0497f317f2cd321772f",
+   "validation_average.csv": "904b4a8a46468d79011ff7186b2867848b3e227474a32de3f67a24da9ab9115f"
+  },
+  "D": {
+   "heldout_average.csv": "fd7762397c68f2ac25a9f586d59853258100ff63339ff428bd28a9a4fdd20e71",
+   "train.csv": "48ec1963fc280ab15b64d099f75caccde731c6d09b2a9743d5cb0a7272609240",
+   "train_average.csv": "0b2ecf0b9d80c92850adaf8a62bde635fda1ec2631b3b60dd72c6d14a85d6012",
+   "validation.csv": "ba6f86c754b26a9364b03461e5b8bcaf82dd1a0313ea6ed951260924ff1f24d7",
+   "validation_average.csv": "c61c8cc2dba14333df2370ac99bce662853a391230e9e435575b183f5b4ec13e"
+  }
+ }
+}

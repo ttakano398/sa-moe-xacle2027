@@ -1,0 +1,26 @@
+{
+ "_note": "SA-MoE (w/ DistQwen3), short SA-MoE-DQ: SA-MoE with its Qwen3-Omni expert replaced by DistQwen3 (the Qwen3-Omni student of DistSA-MoE). The other five experts are SA-MoE's. The gate is searched again on the OOF bank of these six experts (Optuna TPE seed 0, 100 trials; trial 21).",
+ "name": "SA-MoE (w/ DistQwen3)",
+ "short_name": "SA-MoE-DQ",
+ "stage": "combination",
+ "reuse": {
+  "aurola": "sa-moe",
+  "af3": "sa-moe",
+  "m2d": "sa-moe",
+  "finelap": "sa-moe",
+  "krr": "sa-moe",
+  "qwen3": "distsa-moe"
+ },
+ "experts": [
+  "aurola",
+  "af3",
+  "m2d",
+  "finelap",
+  "qwen3",
+  "krr"
+ ],
+ "gate": {
+  "q": 0.5924357761618625,
+  "T": 0.7320083714949964
+ }
+}

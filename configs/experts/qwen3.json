@@ -1,0 +1,61 @@
+{
+ "description": "Qwen3-Omni-30B-A3B-Instruct (Thinker only): LoRA (rank 16, alpha 32, dropout 0.05) on the query/key/value/output projections of the self-attention in all language-model layers, plus a two-layer MLP regression head; audio encoder, MoE feed-forward networks and routing modules frozen.",
+ "architecture": "alm",
+ "env": "alm",
+ "seed": 3,
+ "lr_peak_epoch": 0,
+ "max_len": 10,
+ "screening_threshold": 5,
+ "loss": {
+  "weights": [
+   1.0,
+   0.5
+  ],
+  "margin": 0.1
+ },
+ "optimizer": {
+  "weight_decay": 0.0,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08
+ },
+ "batch_size": 4,
+ "lr": 3e-05,
+ "epochs": 10,
+ "early_stop_patience": 2,
+ "alm": {
+  "hidden": 1024,
+  "dropout": 0.1,
+  "gradient_checkpointing": true,
+  "frozen_modules": [
+   "audio_tower"
+  ],
+  "prompt": {
+   "instruction": "Caption: {caption}\nHow well does the audio match the caption? Rate from 0 to 10."
+  },
+  "lora": {
+   "rank": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "target_modules": ".*model\\.layers\\.\\d+\\.self_attn\\.(q_proj|k_proj|v_proj|o_proj)$"
+  }
+ },
+ "backbone": {
+  "pin": "qwen3",
+  "model_id": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "model_class": "Qwen3OmniMoeForConditionalGeneration",
+  "torch_dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "sampling_rate": 16000,
+  "processor_kwargs": {
+   "text_kwargs": {
+    "padding": true
+   }
+  },
+  "submodule": "thinker",
+  "local_dir": "alm/qwen3-omni-30b-a3b-instruct"
+ }
+}

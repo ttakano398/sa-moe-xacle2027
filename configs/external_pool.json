@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "seed": 0,
+  "sources": {
+    "clotho": {
+      "zenodo_record": "3490684",
+      "files": ["clotho_captions_development.csv", "clotho_captions_evaluation.csv",
+                "clotho_metadata_development.csv", "clotho_metadata_evaluation.csv",
+                "clotho_audio_development.7z", "clotho_audio_evaluation.7z", "LICENSE"]
+    },
+    "wavcaps": {
+      "repo": "cvssp/WavCaps",
+      "revision": "0930ec11ded28fa0eaa910fde2f6fc3538acbeac",
+      "files": ["json_files/SoundBible/sb_final.json", "Zip_files/SoundBible/SoundBible.zip"]
+    },
+    "audiocaps_captions": {
+      "repo": "cdjkim/audiocaps",
+      "commit": "d004db3ea1b01cf4fd0347dd8d27db90cadc8809",
+      "files": ["dataset/train.csv", "dataset/val.csv", "dataset/test.csv"]
+    }
+  },
+  "xacle_inputs_sha256": {
+    "test.csv": "b20e0f3275e62bfc222270c55b00347a82d7398fc54a4ca29364485610e6833a",
+    "test_average.csv": "27a068417ef21b80adc1a7d1d9f483e37f8c41e750aadc9e802ec396cfe99707",
+    "train.csv": "dc43338d4a5dfa0d0b0619eeb5943fc2e49e00bfb359e6fc0c124074407b5a29",
+    "train_average.csv": "02db81b97a482534fcc3ae6da0d46c1c3818f9d4431a1b99e42b867125b1f579",
+    "validation.csv": "8862fe17cf41753b2f195d29f2b1d367159ddad79621de6a3591655f52c01b1c",
+    "validation_average.csv": "4bb7ddb887a7edf684c97bc071d0a23790b0013e0737773581f5532ed0d444aa"
+  },
+  "expected": {
+    "clips": 5060,
+    "pairs": 15180,
+    "by_source": {"clotho": 3932, "soundbible": 1128},
+    "reference_audio_clips": 4500,
+    "excluded": {"audio_matches_xacle": 56, "caption_in_xacle": 24, "duplicate_within_pool": 30},
+    "pairs_sha256": "82ae263c52fb5d73a293bcd8af0b17898a163b79d93dd0baf402f5ea67efce44",
+    "pairs_without_text_sha256": "de525499d1a296bcf17b92eecafa48c326a451b971147b0f23e1ce83a7256138",
+    "audio_listing_sha256": "0046c35f136eb42197da17e7d4101b64eae0c18e7fc1643be579b5f0355dcef0",
+    "training_table_sha256": "fc6955106714b6b94cf3b73b7dcbc474df0d78322f67508b1f9e555ab6d969c8",
+    "clip_sources_sha256": null
+  }
+}

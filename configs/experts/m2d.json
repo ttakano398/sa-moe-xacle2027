@@ -1,0 +1,34 @@
+{
+ "description": "M2D-CLAP 2025 (CLAPScore-based, SPO-CLAPScore recipe): the whole audio encoder and audio projector are fine-tuned, the BERT text encoder and text projector are frozen; score = 10 x cosine(audio, text).",
+ "architecture": "m2d",
+ "env": "main",
+ "seed": 3,
+ "lr_peak_epoch": 0,
+ "max_len": 10,
+ "screening_threshold": 5,
+ "loss": {
+  "weights": [
+   1.0,
+   0.5
+  ],
+  "margin": 0.1
+ },
+ "optimizer": {
+  "weight_decay": 0.0,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08
+ },
+ "batch_size": 32,
+ "lr": 6.0788600431831263e-05,
+ "epochs": 50,
+ "early_stop_patience": 20,
+ "m2d": {
+  "adaptation": {
+   "audio": "full",
+   "text": "frozen"
+  }
+ }
+}

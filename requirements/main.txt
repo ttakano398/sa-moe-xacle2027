@@ -1,0 +1,23 @@
+# Main environment: M2D-CLAP, FineLAP, kernel ridge, gating module (incl. the Optuna q/T search), folds. Versions used for the published runs.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128; platform_machine == "x86_64"
+torchaudio==2.7.1+cu128; platform_machine == "x86_64"
+torchvision==0.22.1; platform_machine == "aarch64"
+torchaudio==2.7.1; platform_machine == "aarch64"
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+timm==0.4.5
+einops==0.8.1
+nnAudio==0.3.3
+transformers==4.57.3
+sentencepiece==0.2.1
+protobuf==5.29.5
+soundfile==0.13.1
+tqdm==4.67.1
+safetensors==0.8.0
+# FineLAP's remote code imports matplotlib.
+matplotlib==3.10.3
+# q/T search of the gating module (`train`); the published search used this version.
+optuna==4.5.0

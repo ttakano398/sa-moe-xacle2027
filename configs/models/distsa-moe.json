@@ -1,0 +1,38 @@
+{
+ "_note": "DistSA-MoE: the three ALM experts are students distilled from SA-MoE (retrained from pretrained weights; Train target (1 - alpha) * SPO + alpha * moment-matched cross-fitted SA-MoE score; plus the external pairs scored by the teacher of the same scope). M2D-CLAP, FineLAP and krr are SA-MoE's initial experts (`reuse`). The gate is searched again on the OOF bank of these six experts. Optuna TPE seed 0, 100 trials; trial 98.",
+ "name": "DistSA-MoE",
+ "stage": "student",
+ "teacher": "sa-moe",
+ "alpha": 0.7,
+ "external": {
+  "pool": "external_pool",
+  "pairs": "all"
+ },
+ "students": [
+  "aurola",
+  "af3",
+  "qwen3"
+ ],
+ "student_overrides": {
+  "aurola": {
+   "early_stop_patience": 2
+  }
+ },
+ "reuse": {
+  "m2d": "sa-moe",
+  "finelap": "sa-moe",
+  "krr": "sa-moe"
+ },
+ "experts": [
+  "aurola",
+  "af3",
+  "m2d",
+  "finelap",
+  "qwen3",
+  "krr"
+ ],
+ "gate": {
+  "q": 0.43244286329569126,
+  "T": 0.050115392717924714
+ }
+}

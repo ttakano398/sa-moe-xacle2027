@@ -1,0 +1,15 @@
+# Not part of the repository: third-party code, weights, data and outputs
+/third_party/portable_m2d.py
+*.pt
+*.pth
+*.safetensors
+*.wav
+*.flac
+/work/
+/pretrained/
+/checkpoints/
+/data/*
+.cache/
+__pycache__/
+*.pyc
+.venv*/

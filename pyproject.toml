@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sa-moe-xacle2027"
+version = "0.1.0"
+description = "SA-MoE: score-adaptive mixture of experts for XACLE 2027 audio-text alignment score prediction (SA-MoE, DistSA-MoE, DistQwen3, SA-MoE (w/ DistQwen3))"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+# Pinned dependencies are in requirements/main.txt and requirements/alm.txt (two environments).
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

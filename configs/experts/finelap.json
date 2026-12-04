@@ -1,0 +1,32 @@
+{
+ "description": "FineLAP (CLAPScore-based): LoRA (rank 8, alpha 16) on the query/value projections of the self-attention in all 12 EAT audio-encoder blocks plus the fine-tuned global audio projector; the RoBERTa text encoder is frozen; score = 10 x cosine(audio, text).",
+ "architecture": "finelap",
+ "env": "main",
+ "seed": 3,
+ "lr_peak_epoch": 0,
+ "max_len": 10,
+ "screening_threshold": 5,
+ "loss": {
+  "weights": [
+   1.0,
+   0.5
+  ],
+  "margin": 0.1
+ },
+ "optimizer": {
+  "weight_decay": 0.0,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08
+ },
+ "batch_size": 32,
+ "lr": 3e-05,
+ "epochs": 50,
+ "early_stop_patience": 20,
+ "lora": {
+  "rank": 8,
+  "alpha": 16
+ }
+}

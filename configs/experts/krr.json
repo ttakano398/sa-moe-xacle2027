@@ -1,0 +1,10 @@
+{
+ "description": "Kernel ridge regression (RBF kernel, regularisation 1.0, bandwidth scale 0.5 / median squared distance) on frozen FineLAP, M2D-CLAP and PE-A-Frame (small) audio-text features.",
+ "architecture": "krr",
+ "env": "main",
+ "screening_threshold": 5,
+ "krr": {
+  "gamma_scale": 0.5,
+  "alpha": 1.0
+ }
+}

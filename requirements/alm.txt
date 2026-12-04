@@ -1,0 +1,23 @@
+# ALM environment: AuroLA, Audio Flamingo 3, Qwen3-Omni (LoRA via peft) and PE-A-Frame features.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128; platform_machine == "x86_64"
+torchaudio==2.7.1+cu128; platform_machine == "x86_64"
+torchvision==0.22.1; platform_machine == "aarch64"
+torchaudio==2.7.1; platform_machine == "aarch64"
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+timm==0.4.5
+einops==0.8.1
+nnAudio==0.3.3
+sentencepiece==0.2.1
+protobuf==5.29.5
+soundfile==0.13.1
+tqdm==4.67.1
+transformers==5.18.0
+huggingface-hub==1.33.0
+tokenizers==0.23.1
+safetensors==0.8.0
+accelerate==1.15.0
+peft==0.21.1
