@@ -4,6 +4,8 @@
 
 Official implementation of our submitted systems for the [XACLE Challenge 2027](https://xacle.org/2027/index.html).
 
+[![XACLE 2027](https://img.shields.io/badge/%F0%9F%A5%88%202nd%20Place-XACLE%20Challenge%202027-2F3640?style=flat&labelColor=6E7378)](https://xacle.org/2027/results.html)
+
 <!-- [![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)]() -->
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange)](https://huggingface.co/ttakano398/sa-moe-xacle2027)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org)
@@ -192,6 +194,10 @@ Single experts, workspaces and the code layout: [docs/advanced.md](docs/advanced
   License) and the Qwen3-Omni adapters (Apache-2.0). FineLAP's MIT terms also apply to the modified
   FineLAP projector. See the model card on Hugging Face.
 - Pretrained models and datasets keep their own licences: [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## News
+
+- **2026-12-18**: 🥈 Our system **SA-MoE (w/ DistQwen3)** won **2nd place** in the [XACLE Challenge 2027](https://xacle.org/2027/results.html)!
 
 ## Citation
 
