@@ -7,6 +7,7 @@ Official implementation of our submitted systems for the [XACLE Challenge 2027](
 [![XACLE 2027](https://img.shields.io/badge/%F0%9F%A5%88%202nd%20Place-XACLE%20Challenge%202027-2F3640?style=flat&labelColor=6E7378)](https://xacle.org/2027/results.html)
 
 <!-- [![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)]() -->
+[![Technical Report](https://img.shields.io/badge/Technical%20Report-PDF-b31b1b)](https://xacle.org/2027/docs/paper/Takano_UTokyo_Takano_UTokyo.pdf)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange)](https://huggingface.co/ttakano398/sa-moe-xacle2027)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.7-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
